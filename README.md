@@ -77,6 +77,4 @@ Churn Rate % = DIVIDE([Churned Customers], [Total Customers], 0) * 100
 
 ├── Customer Churn Analysis for Customer Retention Dashboard.pbix  # Main Power BI Workbook File
 
-├── dashboard_screenshot.png      # High-resolution Dashboard Output
-
 ├── README.md                     # Project Documentation & Insights
